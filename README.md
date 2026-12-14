@@ -1,15 +1,30 @@
-# Infectious-diseases-
-🚨 New Study Alert! 🚨
-Our comprehensive analysis over eight years in Saudi Arabia reveals significant variations in notifiable diseases linked to regional influences like climate and healthcare infrastructure. 🌍🔍
+# Notifiable Infectious Diseases in Saudi Arabia: An Eight-Year Analysis of Surveillance Data
 
-Critical trends and patterns have been uncovered, emphasizing the urgent need for targeted enhancements in food safety measures and public health strategies. 🛡️🍽️
+## Objective
+To describe the prevalence, temporal trends and regional distribution of notifiable infectious and foodborne diseases in Saudi Arabia over an eight-year period.
 
-This study delves deep into disease dynamics, offering actionable insights crucial for crafting effective measures to prevent foodborne illnesses and enhance health outcomes in the region. 🌟📈
+## Data
+National surveillance data on reported cases and incidence rates of notifiable infectious diseases, by region, month and demographic group (see the `.xlsx` and `.sav` files in this repository).
 
-Join us as we dissect these findings and discuss how they can shape the future of public health in Saudi Arabia! 
+## Methods
+- Data cleaning and restructuring of the surveillance records.
+- Descriptive statistics of prevalence by region, season and demographic group.
+- Spearman correlation, Kruskal–Wallis and Mann–Whitney tests, and regression.
+- Time-series and geospatial visualisation.
 
-•	Purpose: To investigate the prevalence, temporal trends, and regional distribution of notifiable infectious and foodborne diseases across Saudi Arabia.
-•	Tools Used: R, SPSS, and Excel (for descriptive statistics, Spearman correlation, Kruskal–Wallis, Mann–Whitney, regression, and time-series visualization).
-•	Main Tasks: Cleaned and structured national surveillance data; analyzed disease prevalence by region, season, and demographic factors; conducted correlation and non-parametric tests; and developed time-series and geospatial visualizations.
-•	Results & Impact: Identified Brucellosis, Amoebic Dysentery, and Salmonella as the most common infections, with significant seasonal and regional patterns. Findings support targeted public health interventions and food safety strategies in high-risk regions.
-<img width="468" height="190" alt="image" src="https://github.com/user-attachments/assets/d15190cd-be77-4766-a0df-e796e7b04114" />
+**Software:** R, SPSS, Excel.
+
+## Main findings
+- Brucellosis, amoebic dysentery and salmonellosis were the most frequently reported infections.
+- Reported cases showed significant seasonal and regional variation.
+- These patterns can help target public health and food-safety interventions in higher-risk regions.
+
+## Files
+- `infectious disease project .pdf`: full analysis report
+- `Reported Cases and Incidence Rates of Certain Notifiable Infectious Diseases (1) (6).xlsx`: source data
+- `Brucellosis.sav`, `Hepatits A.sav`, `MONTHS SPSS .sav`, `Region with disseas.sav`: SPSS datasets used in the analysis
+
+<img width="468" height="190" alt="Summary figure" src="https://github.com/user-attachments/assets/d15190cd-be77-4766-a0df-e796e7b04114" />
+
+## Author
+Maryam Alburai, MSc Mathematics & Statistics ([github.com/mrymyosef](https://github.com/mrymyosef))
