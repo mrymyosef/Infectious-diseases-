@@ -27,4 +27,4 @@ National surveillance data on reported cases and incidence rates of notifiable i
 <img width="468" height="190" alt="Summary figure" src="https://github.com/user-attachments/assets/d15190cd-be77-4766-a0df-e796e7b04114" />
 
 ## Author
-Maryam Alburai, MSc Mathematics & Statistics ([github.com/mrymyosef](https://github.com/mrymyosef))
+Maryam Alburai, MSc Mathematics ([github.com/mrymyosef](https://github.com/mrymyosef))
